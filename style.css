@@ -1,0 +1,28 @@
+.header1{
+  background-color:  #F3FDE8;
+  text-align: center;
+}
+
+h1,h2,h3,h4 {
+  font-size: 24px;
+  -webkit-text-stroke: 1px black;
+}
+
+table, th, td {
+border: 1px solid black;
+border-collapse: collapse;
+padding: 8px;
+}
+
+/* Nav và Footer */
+nav, footer {
+  background-color: #d4f2f4;
+  color: #0b0848;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: #0b0848;
+  text-decoration: none;
+  margin:10px;
+}
